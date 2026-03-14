@@ -1,0 +1,18 @@
+# Example configuration file for Endee AI Semantic Search System
+# Copy this file to config.yaml and adjust values as needed
+
+embedding:
+  model_name: "all-MiniLM-L6-v2"
+  dimension: 384
+
+search:
+  default_k: 10
+  max_k: 100
+
+endee:
+  db_path: "./data/endee.db"
+  index_name: "semantic_search"
+
+logging:
+  level: "INFO"
+  file: "./logs/system.log"

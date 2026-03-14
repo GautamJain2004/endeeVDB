@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Project specific
+data/endee.db
+data/*.db
+logs/*.log
+config.yaml
+.env
+
+# GitHub tokens
+github_token.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Endee repository (will be cloned)
+endee/
+dependencies/
+
+# Kiro spec files (optional - remove if you want to keep spec documentation in repo)
+.kiro/

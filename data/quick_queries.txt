@@ -1,0 +1,31 @@
+# Quick Example Queries for Semantic Search Demo
+
+# Query 1: Neural network training (conversational language)
+How do neural networks learn and improve their accuracy?
+
+# Query 2: Natural language processing (plain language)
+What techniques help computers understand human language?
+
+# Query 3: Overfitting problem (problem description)
+My model memorizes training data instead of generalizing
+
+# Query 4: Computer vision (informal description)
+Building systems that can identify objects in photos
+
+# Query 5: Technical terms (keyword search)
+attention mechanism transformer
+
+# Query 6: Unsupervised learning (concept description)
+discovering patterns in data without human annotations
+
+# Query 7: General improvement (broad query)
+techniques to make machine learning models work better
+
+# Query 8: Cross-domain query (environmental science)
+global warming greenhouse gases fossil fuels
+
+# Query 9: Sequence processing (with examples)
+handling sequential data like time series or text
+
+# Query 10: Model deployment (business language)
+putting trained models into production environments
